@@ -22,4 +22,5 @@ abstract class AuthRepository {
   Future<Either<Failure, void>> refreshToken();
 
   Future<Either<Failure, void>> forgotPassword({required String email});
+
 }
